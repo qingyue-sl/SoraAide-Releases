@@ -4,9 +4,15 @@
 
 ## 下载与安装
 
-**[下载 Windows x64 内测版 0.1.0-beta.1](https://github.com/qingyue-sl/SoraAide-Releases/releases/download/v0.1.0-beta.1/SoraAide.App-win-Setup.exe)** · [查看版本说明和校验值](https://github.com/qingyue-sl/SoraAide-Releases/releases/tag/v0.1.0-beta.1)
+**[下载 Windows x64 内测版 0.1.0-beta.2](https://github.com/qingyue-sl/SoraAide-Releases/releases/download/v0.1.0-beta.2/SoraAide-win-x64-Setup.exe)** · [查看版本说明和校验值](https://github.com/qingyue-sl/SoraAide-Releases/releases/tag/v0.1.0-beta.2)
 
-运行 `SoraAide.App-win-Setup.exe` 即可安装，已包含 .NET 运行环境。安装包尚未签名，Windows 可能显示安全提示。首次使用请阅读应用内的用户许可协议和隐私政策。
+运行 `SoraAide-win-x64-Setup.exe` 可选择安装目录，安装包已包含 .NET 运行环境。安装包尚未签名，Windows 可能显示安全提示。首次使用请阅读应用内的用户许可协议和隐私政策。
+
+已安装 beta.1？打开「设置 → 关于 → 软件更新」，选择测试版通道并检查更新。更新沿用原安装目录。如需换盘，请先备份重要资料，退出应用，普通卸载后再选择新目录安装。
+
+## 卸载与数据
+
+在「设置 → 关于」点击「卸载软件」，或双击安装根目录的「卸载晴乐小秘书」。普通卸载保留个人数据。勾选清除数据并再次确认后，会删除本机应用记录和自动备份。卸载会清空安装目录，请提前移出其中的个人文件。
 
 ## 试试这些操作
 
